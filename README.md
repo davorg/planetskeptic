@@ -1,3 +1,5 @@
+***Note:*** This repo has been archived and the website no longer exists.
+
 # Planet Skeptic
 
 **The Planet of Skepticism**
